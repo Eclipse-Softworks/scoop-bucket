@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0-rc7",
+  "version": "1.1.0-rc8",
   "description": "IRIS: A compiled systems, AI/ML, and UI programming language with bundled LLVM toolchain",
   "homepage": "https://github.com/Eclipse-Softworks/IRIS",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-x86_64-pc-windows-msvc.zip",
-      "hash": "b8da2202df4e44679a72d7997ae49781f2d7a48f932259855669f6d43df866a4"
+      "url": "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-x86_64-pc-windows-msvc.zip",
+      "hash": "523746d5624caca2e84bca5b18906a3a68be08da42a6610a374767668d9273f3"
     },
     "arm64": {
-      "url": "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc7/iris-v1.1.0-rc7-aarch64-pc-windows-msvc.zip",
-      "hash": "6ec6268e21b77666f87eeeff0183a1751704d37392a0ee473a15c871d411bd62"
+      "url": "https://github.com/Eclipse-Softworks/IRIS/releases/download/v1.1.0-rc8/iris-v1.1.0-rc8-aarch64-pc-windows-msvc.zip",
+      "hash": "42a5d8fc3d24be45dc68dc543a646bafab32def987bf0f28b732f8d7ae96ada0"
     }
   },
   "bin": [
